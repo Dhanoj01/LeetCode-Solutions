@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Dhanoj01/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [1470-shuffle-the-array](https://github.com/Dhanoj01/LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Dhanoj01/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Dhanoj01/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Divide and Conquer
